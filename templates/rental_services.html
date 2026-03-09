@@ -1,0 +1,83 @@
+{% extends "base.html" %}
+{% block content %}
+
+<div class="container py-5">
+    <div class="text-center mb-5">
+        <h2 class="fw-bold text-success">บริการเช่าอุปกรณ์สำนักงาน</h2>
+        <p class="text-muted mx-auto" style="max-width: 700px;">เช่าเครื่องถ่ายเอกสารและคอมพิวเตอร์คุณภาพสูง เหมาะสำหรับองค์กร ออกบูธ หรือจัดอบรม สัญญาเช่าคุ้มค่าที่สุด</p>
+    </div>
+
+    <h4 class="fw-bold mb-4 text-dark">📷 เช่าเครื่องถ่ายเอกสาร</h4>
+    <div class="row g-4 mb-5">
+        {% for printer in rental_printers %}
+        <div class="col-md-4">
+            <div class="card h-100 border-0 shadow-sm rounded-4 overflow-hidden">
+                <img src="/static/uploads/{{ printer.image_file }}" class="card-img-top" alt="{{ printer.name }}" style="height: 220px; object-fit: contain;">
+                <div class="card-body p-4">
+                    <h5 class="fw-bold">{{ printer.name }}</h5>
+                    <p class="text-muted small">{{ printer.description }}</p>
+                    <p class="text-success fw-bold fs-5 mb-1">{{ "{:,.2f}".format(printer.price) }} บาท/เดือน</p>
+                    <span class="badge bg-light text-dark mb-3">เงื่อนไข: สัญญา 1 ปี</span>
+                </div>
+            </div>
+        </div>
+        {% endfor %}
+    </div>
+
+    <h4 class="fw-bold mb-4 text-dark">💻 เช่าคอมพิวเตอร์ / Notebook</h4>
+    <div class="row g-4 mb-5">
+        {% for computer in rental_computers %}
+        <div class="col-md-4">
+            <div class="card h-100 border-0 shadow-sm rounded-4 p-4 text-center">
+                <i class="bi bi-laptop text-primary display-4 mb-3"></i>
+                <h5 class="fw-bold">{{ computer.name }}</h5>
+                <p class="text-muted small">{{ computer.description }}</p>
+                <p class="text-primary fw-bold fs-5 mb-0">{{ "{:,.2f}".format(computer.price) }} บาท/วัน</p>
+                <small class="text-muted">เหมาะสำหรับออกบูธ/จัดอบรม</small>
+            </div>
+        </div>
+        {% endfor %}
+    </div>
+
+    <div class="card shadow-lg border-0 p-5 rounded-4 mt-5 bg-light">
+        <div class="row align-items-center">
+            <div class="col-md-5">
+                <h3 class="fw-bold text-dark">ขอใบเสนอราคา</h3>
+                <p class="text-muted">กรอกรายละเอียดเพื่อรับข้อเสนอเช่าที่ดีที่สุดสำหรับองค์กรของคุณ</p>
+            </div>
+            <div class="col-md-7">
+                <form>
+                    <div class="row g-3">
+                        <div class="col-sm-6">
+                            <input type="text" class="form-control rounded-pill" placeholder="ชื่อ-นามสกุล">
+                        </div>
+                        <div class="col-sm-6">
+                            <input type="text" class="form-control rounded-pill" placeholder="ชื่อบริษัท">
+                        </div>
+                        <div class="col-sm-6">
+                            <input type="email" class="form-control rounded-pill" placeholder="อีเมล">
+                        </div>
+                        <div class="col-sm-6">
+                            <input type="tel" class="form-control rounded-pill" placeholder="เบอร์โทรศัพท์">
+                        </div>
+                        <div class="col-12">
+                            <select class="form-select rounded-pill">
+                                <option selected>เลือกบริการที่สนใจ</option>
+                                <option value="1">เช่าเครื่องถ่ายเอกสาร</option>
+                                <option value="2">เช่าคอมพิวเตอร์/Notebook</option>
+                            </select>
+                        </div>
+                        <div class="col-12">
+                            <textarea class="form-control rounded-3" rows="3" placeholder="รายละเอียดเพิ่มเติม (จำนวนเครื่อง, ระยะเวลา)"></textarea>
+                        </div>
+                        <div class="col-12">
+                            <button type="submit" class="btn btn-success btn-lg rounded-pill w-100">ส่งคำขอใบเสนอราคา</button>
+                        </div>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>
+
+{% endblock %}

@@ -1,0 +1,62 @@
+{% extends "base.html" %}
+{% block content %}
+
+<div class="container py-5">
+    <div class="row g-5">
+        <div class="col-lg-6">
+            <h2 class="fw-bold mb-3">ติดต่อเรา</h2>
+            <p class="text-muted mb-4">สอบถามบริการซ่อมหรือเช่าเครื่อง ได้ที่:</p>
+            
+            <div class="d-flex mb-3">
+                <i class="bi bi-geo-alt-fill text-primary fs-4 me-3"></i>
+                <div>
+                    <h5 class="mb-1">ที่อยู่</h5>
+                    <p class="text-muted">123 ถ.ไอที เขตเมือง จ.ภูเก็ต</p>
+                </div>
+            </div>
+            
+            <div class="d-flex mb-3">
+                <i class="bi bi-telephone-fill text-primary fs-4 me-3"></i>
+                <div>
+                    <h5 class="mb-1">เบอร์โทรศัพท์</h5>
+                    <p class="text-muted">081-234-5678</p>
+                </div>
+            </div>
+
+            <div class="d-flex mb-3">
+                <i class="bi bi-line text-success fs-4 me-3"></i>
+                <div>
+                    <h5 class="mb-1">Line ID</h5>
+                    <p class="text-muted">@officeexpert</p>
+                </div>
+            </div>
+            
+            <div class="ratio ratio-16x9 mt-4 rounded-3 overflow-hidden shadow-sm">
+                <iframe src="https://www.google.com/maps/embed?..." style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+            </div>
+        </div>
+
+        <div class="col-lg-6">
+            <div class="card shadow-lg border-0 p-5 rounded-4">
+                <h4 class="fw-bold mb-4">ส่งข้อความถึงเรา</h4>
+                <form>
+                    <div class="mb-3">
+                        <label class="form-label text-muted">ชื่อ-นามสกุล</label>
+                        <input type="text" class="form-control p-3 rounded-3" placeholder="ชื่อของคุณ">
+                    </div>
+                    <div class="mb-3">
+                        <label class="form-label text-muted">อีเมล / เบอร์โทร</label>
+                        <input type="text" class="form-control p-3 rounded-3" placeholder="ติดต่อกลับ">
+                    </div>
+                    <div class="mb-3">
+                        <label class="form-label text-muted">ข้อความ</label>
+                        <textarea class="form-control p-3 rounded-3" rows="5" placeholder="รายละเอียดบริการที่สนใจ"></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-lg w-100 rounded-pill mt-3">ส่งข้อความ</button>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>
+
+{% endblock %}

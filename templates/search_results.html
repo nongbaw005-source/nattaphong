@@ -1,0 +1,49 @@
+{% extends "base.html" %}
+{% block content %}
+
+<div class="container py-5">
+    <h3 class="fw-bold mb-4">ผลการค้นหาสำหรับ: <span class="text-primary">"{{ query }}"</span></h3>
+    
+    {% if not products and not repairs %}
+    <div class="text-center py-5">
+        <i class="bi bi-search display-1 text-muted"></i>
+        <p class="lead mt-3">ไม่พบผลลัพธ์ที่ตรงกัน</p>
+    </div>
+    {% endif %}
+
+    {% if products %}
+    <h5 class="fw-bold mt-4 mb-3">สินค้าที่พบ</h5>
+    <div class="row g-3">
+        {% for product in products %}
+        <div class="col-md-3">
+            <div class="card shadow-sm border-0 rounded-4">
+                <img src="/static/uploads/{{ product.image_file }}" class="card-img-top" style="height: 150px; object-fit: contain;">
+                <div class="card-body text-center p-3 ">
+                    <h6 class="fw-bold">{{ product.name }}</h6>
+                    <a href="/product/{{ product.id }}" class="btn btn-sm btn-outline-primary rounded-pill w-100">ดูรายละเอียด</a>
+                </div>
+            </div>
+        </div>
+        {% endfor %}
+    </div>
+    {% endif %}
+
+    {% if repairs %}
+    <h5 class="fw-bold mt-4 mb-3">ผลงานซ่อมที่พบ</h5>
+    <div class="row g-3">
+        {% for repair in repairs %}
+        <div class="col-md-3">
+            <div class="card shadow-sm border-0 rounded-4">
+                <img src="/static/uploads/{{ repair.after_img }}" class="card-img-top" style="height: 150px; object-fit: cover;">
+                <div class="card-body p-3">
+                    <h6 class="fw-bold">{{ repair.title }}</h6>
+                    <a href="/portfolio" class="btn btn-sm btn-outline-dark rounded-pill w-100">ดูผลงาน</a>
+                </div>
+            </div>
+        </div>
+        {% endfor %}
+    </div>
+    {% endif %}
+</div>
+
+{% endblock %}

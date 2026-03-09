@@ -1,0 +1,39 @@
+{% extends "base.html" %}
+{% block content %}
+
+<div class="container py-5">
+    <div class="text-center mb-5">
+        <h2 class="fw-bold text-primary">บริการซ่อมอุปกรณ์สำนักงาน</h2>
+        <p class="text-muted mx-auto" style="max-width: 700px;">ทีมช่างผู้เชี่ยวชาญพร้อมให้บริการซ่อมแซมคอมพิวเตอร์ ปริ้นเตอร์ และอุปกรณ์สำนักงานทุกชนิด รวดเร็ว แม่นยำ และมีรับประกันงานซ่อม</p>
+    </div>
+
+    <div class="row g-4">
+        <div class="col-md-4">
+            <div class="card p-4 h-100 border-0 shadow-sm rounded-4 text-center">
+                <i class="bi bi-laptop text-primary display-4 mb-3"></i>
+                <h5 class="fw-bold">ซ่อมคอม/Notebook</h5>
+                <p class="text-muted small">เปิดไม่ติด, จอฟ้า, เครื่องช้า, เปลี่ยนจอ, เปลี่ยนแบต, ลงวินโดว์ใหม่</p>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="card p-4 h-100 border-0 shadow-sm rounded-4 text-center">
+                <i class="bi bi-printer text-success display-4 mb-3"></i>
+                <h5 class="fw-bold">ซ่อมเครื่องพิมพ์</h5>
+                <p class="text-muted small">เครื่องค้าง, กระดาษติด, หมึกไม่ออก, ซ่อมบอร์ด, เปลี่ยนอะไหล่</p>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="card p-4 h-100 border-0 shadow-sm rounded-4 text-center">
+                <i class="bi bi-router text-warning display-4 mb-3"></i>
+                <h5 class="fw-bold">ซ่อมอุปกรณ์อื่นๆ</h5>
+                <p class="text-muted small">ซ่อมเครื่องสแกน, โปรเจคเตอร์, ระบบเครือข่าย (Network)</p>
+            </div>
+        </div>
+    </div>
+    
+    <div class="text-center mt-5">
+        <a href="/contact" class="btn btn-primary rounded-pill px-4">แจ้งซ่อม/ปรึกษาอาการ</a>
+    </div>
+</div>
+
+{% endblock %}

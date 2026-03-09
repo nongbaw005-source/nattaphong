@@ -1,0 +1,63 @@
+{% extends "base.html" %}
+{% block content %}
+
+<div class="container py-5">
+    <h2 class="fw-bold mb-4">ตะกร้าสินค้าของคุณ</h2>
+    
+    {% if cart_items %}
+    <div class="row">
+        <div class="col-md-8">
+            <div class="card shadow-sm border-0 rounded-4 p-3">
+                {% for item in cart_items %}
+                <div class="row align-items-center mb-3 pb-3 border-bottom">
+                    <div class="col-2">
+                        <img src="/static/uploads/{{ item.product.image_file }}" class="img-fluid rounded-3">
+                    </div>
+                    <div class="col-4">
+                        <h6 class="fw-bold">{{ item.product.name }}</h6>
+                        <small class="text-muted">{{ "{:,.2f}".format(item.product.price) }} บาท</small>
+                    </div>
+                    <div class="col-2">
+                        <span class="badge bg-light text-dark fs-6">{{ item.quantity }}</span>
+                    </div>
+                    <div class="col-3 text-end">
+                        <p class="fw-bold m-0">{{ "{:,.2f}".format(item.item_total) }} บาท</p>
+                    </div>
+                    <div class="col-1 text-end">
+                        <a href="/remove_from_cart/{{ item.product.id }}" class="text-danger"><i class="bi bi-trash"></i></a>
+                    </div>
+                </div>
+                {% endfor %}
+            </div>
+        </div>
+        
+        <div class="col-md-4">
+            <div class="card shadow-sm border-0 rounded-4 p-4">
+                <h5 class="fw-bold mb-3">สรุปยอดเงิน</h5>
+                <div class="d-flex justify-content-between mb-2">
+                    <p class="text-muted">ยอดรวม</p>
+                    <p class="fw-bold">{{ "{:,.2f}".format(total_price) }} บาท</p>
+                </div>
+                <div class="d-flex justify-content-between mb-3">
+                    <p class="text-muted">ค่าจัดส่ง</p>
+                    <p class="text-success fw-bold">ฟรี</p>
+                </div>
+                <hr>
+                <div class="d-flex justify-content-between mb-4">
+                    <h5 class="fw-bold">ยอดสุทธิ</h5>
+                    <h5 class="fw-bold text-primary">{{ "{:,.2f}".format(total_price) }} บาท</h5>
+                </div>
+                <a href="/checkout" class="btn btn-primary btn-lg rounded-pill w-100">ดำเนินการชำระเงิน</a>
+            </div>
+        </div>
+    </div>
+    {% else %}
+    <div class="text-center py-5 card shadow-sm border-0 rounded-4">
+        <i class="bi bi-cart-x display-1 text-muted"></i>
+        <p class="lead mt-3">ตะกร้าสินค้าของคุณว่างเปล่า</p>
+        <a href="/shop" class="btn btn-outline-primary rounded-pill mt-3">กลับไปเลือกซื้อสินค้า</a>
+    </div>
+    {% endif %}
+</div>
+
+{% endblock %}

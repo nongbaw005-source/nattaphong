@@ -1,0 +1,44 @@
+{% extends "base.html" %}
+{% block content %}
+
+<div class="container py-5">
+    <div class="row g-5">
+        <div class="col-md-6">
+            <div class="card border-0 shadow-sm rounded-4 overflow-hidden">
+                <img src="/static/uploads/{{ product.image_file }}" class="img-fluid" alt="{{ product.name }}">
+            </div>
+        </div>
+
+        <div class="col-md-6">
+            <span class="badge bg-primary rounded-pill mb-2">{{ product.category.name }}</span>
+            <h2 class="fw-bold text-dark">{{ product.name }}</h2>
+            
+            <p class="text-muted mt-3 mb-4">{{ product.description }}</p>
+            
+            <div class="p-4 bg-light rounded-4 mb-4">
+                <p class="text-muted mb-1">ราคา:</p>
+                <p class="text-primary fw-bold fs-2 m-0">{{ "{:,.2f}".format(product.price) }} บาท</p>
+            </div>
+            
+            <form action="/add_to_cart" method="POST" class="d-flex align-items-center gap-3">
+                <input type="hidden" name="product_id" value="{{ product.id }}">
+                
+                <div class="input-group" style="width: 150px;">
+                    <span class="input-group-text bg-white">จำนวน</span>
+                    <input type="number" name="quantity" class="form-control text-center" value="1" min="1">
+                </div>
+                
+                <button type="submit" class="btn btn-success btn-lg rounded-pill flex-grow-1">
+                    <i class="bi bi-cart-plus-fill me-2"></i>หยิบใส่ตะกร้า
+                </button>
+            </form>
+            
+            <hr class="my-4">
+            <a href="/shop" class="text-muted text-decoration-none">
+                <i class="bi bi-arrow-left me-2"></i>กลับไปหน้าร้านค้า
+            </a>
+        </div>
+    </div>
+</div>
+
+{% endblock %}

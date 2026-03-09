@@ -1,0 +1,122 @@
+{% extends "base.html" %}
+{% block content %}
+
+<section class="hero-section text-white text-center py-4" style="background: linear-gradient(135deg, #0d6efd 0%, #001f3f 100%); padding: 60px 0;">
+    <div class="container py-3">
+        <p class="text-uppercase mb-1" style="letter-spacing: 2px; font-size: 0.9rem; color: rgba(255,255,255,0.8);">Fast & Professional Service</p>
+        <h1 class="display-5 fw-bold mb-2">TECHCOMPRO</h1>
+        <p class="lead mb-3 mx-auto" style="max-width: 500px; font-size: 1.1rem;">บริการซ่อม-เช่า-ขาย อุปกรณ์สำนักงานครบวงจร โดยทีมงานมืออาชีพ มั่นใจในคุณภาพ</p>
+        <div class="d-grid gap-2 d-sm-flex justify-content-sm-center">
+            <a href="/contact" class="btn btn-light btn-sm px-3 rounded-pill">แจ้งซ่อมด่วน</a>
+            <a href="/shop" class="btn btn-outline-light btn-sm px-3 rounded-pill">เลือกซื้อสินค้า</a>
+        </div>
+    </div>
+</section>
+
+<section class="container py-4">
+    <h3 class="text-center mb-4 fw-bold">บริการของเรา</h3>
+    <div class="row text-center g-3">
+        <div class="col-md-4">
+            <div class="card h-100 border-0 shadow-sm p-3">
+                <div class="card-body">
+                    <i class="bi bi-tools text-primary display-4"></i>
+                    <h4 class="card-title mt-3">ซ่อมอุปกรณ์</h4>
+                    <p class="card-text text-muted">ซ่อมคอม/โน้ตบุ๊ก ปริ้นเตอร์ และอุปกรณ์สำนักงานทุกชนิด</p>
+                    <a href="/repair-services" class="btn btn-outline-primary btn-sm rounded-pill mt-2">ดูรายละเอียด</a>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="card h-100 border-0 shadow-sm p-3">
+                <div class="card-body">
+                    <div class="icon-box mb-2 text-success">
+                        <i class="bi bi-printer fs-1"></i>
+                    </div>
+                    <h5 class="card-title fw-bold">ให้เช่าเครื่อง</h5>
+                    <p class="card-text text-muted small">เช่าเครื่องถ่ายเอกสารและคอมพิวเตอร์ สำหรับองค์กร</p><br>
+                    <a href="/rental_services" class="btn btn-outline-primary btn-sm rounded-pill mt-2">ดูรายละเอียด</a>                   
+                </div>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="card h-100 border-0 shadow-sm p-3">
+                <div class="card-body">
+                    <div class="icon-box mb-2 text-warning">
+                        <i class="bi bi-cart4 fs-1"></i>
+                    </div>
+                    <h5 class="card-title fw-bold">จำหน่ายอุปกรณ์</h5>
+                    <p class="card-text text-muted small">จำหน่ายอุปกรณ์สำนักงานทั่วไป หมึกพิมพ์ และอะไหล่</p><br>
+                    <a href="/shop" class="btn btn-outline-primary btn-sm rounded-pill mt-2">ดูรายละเอียด</a>  
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+<section class="bg-white py-4">
+   
+        <section class="py-5">
+    <div class="container">
+        <h3 class="text-center mb-5 fw-bold">ผลงานการซ่อมล่าสุด</h3>
+        <div class="row g-4">
+            <div class="col-md-4">
+                <div class="card h-100 shadow-sm rounded-4 overflow-hidden">
+                    <img src="/static/img/repair1.png" class="card-img-top" alt="Repair 1">
+                    <div class="card-body">
+                        <h5 class="card-title fw-bold">โน้ตบุ๊กเปิดไม่ติด</h5>
+                        <p class="card-text text-muted">ใช้เวลาเพียง 1 ชั่วโมง เครื่องกลับมาใช้งานได้เหมือนใหม่</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card h-100 shadow-sm rounded-4 overflow-hidden">
+                    <img src="/static/img/repair2.png" class="card-img-top" alt="Repair 2">
+                    <div class="card-body">
+                        <h5 class="card-title fw-bold">ประกอบคอม / เปลี่ยนบอร์ด</h5>
+                        <p class="card-text text-muted">ซ่อมเมนบอร์ด เปลี่ยนซิลิโคน เครื่องไม่ร้อน</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card h-100 shadow-sm rounded-4 overflow-hidden">
+                    <img src="/static/img/repair3.jpg" class="card-img-top" alt="Repair 3">
+                    <div class="card-body">
+                        <h5 class="card-title fw-bold">อัพเกรด Ram</h5>
+                        <p class="card-text text-muted">เปลี่ยนแรมใหม่</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+        <div class="text-center mt-4">
+            <a href="/portfolio" class="btn btn-outline-primary btn-sm rounded-pill">ดูผลงานทั้งหมด</a>
+        </div>
+    </div>
+</section>
+
+<section class="py-5 bg-light">
+    <div class="container text-center">
+        <h3 class="mb-5 fw-bold">แบรนด์ชั้นนำที่เราให้บริการ</h3>
+        <div class="row align-items-center justify-content-center g-4">
+            
+            <div class="col-lg-1 col-md-2 col-4"><img src="/static/img/client1.png" class="img-fluid" alt="Client 1" style="max-height: 50px;"></div>
+            <div class="col-lg-1 col-md-2 col-4"><img src="/static/img/client2.png" class="img-fluid" alt="Client 2" style="max-height: 50px;"></div>
+            <div class="col-lg-1 col-md-2 col-4"><img src="/static/img/client3.png" class="img-fluid" alt="Client 3" style="max-height: 50px;"></div>
+            <div class="col-lg-1 col-md-2 col-4"><img src="/static/img/client4.png" class="img-fluid" alt="Client 4" style="max-height: 50px;"></div>
+            <div class="col-lg-1 col-md-2 col-4"><img src="/static/img/client5.png" class="img-fluid" alt="Client 5" style="max-height: 50px;"></div>
+            <div class="col-lg-1 col-md-2 col-4"><img src="/static/img/client6.png" class="img-fluid" alt="Client 6" style="max-height: 50px;"></div>
+            <div class="col-lg-1 col-md-2 col-4"><img src="/static/img/client7.png" class="img-fluid" alt="Client 7" style="max-height: 50px;"></div>
+            
+        </div>
+    </div>
+</section>
+
+<style>
+    .grayscale { filter: grayscale(100%); transition: 0.3s; }
+    .grayscale:hover { filter: grayscale(0%); }
+</style>
+
+{% endblock %}

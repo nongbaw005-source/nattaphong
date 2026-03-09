@@ -1,0 +1,172 @@
+{% extends "base.html" %}
+{% block content %}
+
+<div class="container py-5">
+    <div class="text-center mb-5">
+        <h2 class="fw-bold text-primary">ผลงานการซ่อม</h2>
+        <p class="text-muted">ตัวอย่างผลงานการแก้ไขปัญหาอุปกรณ์สำนักงานของลูกค้า</p>
+    </div>
+
+    <ul class="nav nav-pills justify-content-center mb-4 gap-2" id="repairTab" role="tablist">
+        <li class="nav-item" role="presentation">
+            <button class="nav-link active rounded-pill px-4" id="all-tab" data-bs-toggle="tab" data-bs-target="#all" type="button">ทั้งหมด</button>
+        </li>
+        <li class="nav-item" role="presentation">
+            <button class="nav-link rounded-pill px-4" id="computer-tab" data-bs-toggle="tab" data-bs-target="#computer" type="button">คอมพิวเตอร์</button>
+            
+        </li>
+        <li class="nav-item" role="presentation">
+            <button class="nav-link rounded-pill px-4" id="printer-tab" data-bs-toggle="tab" data-bs-target="#printer" type="button">เครื่องพิมพ์</button>
+        </li>
+        <li class="nav-item" role="presentation">
+            <button class="nav-link rounded-pill px-4" id="other-tab" data-bs-toggle="tab" data-bs-target="#other" type="button">อื่นๆ</button>
+        </li>
+    </ul>
+
+    <div class="tab-content" id="repairTabContent">
+        
+        <div class="tab-pane fade show active" id="all" role="tabpanel">
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="card h-100 shadow-sm border-0 rounded-4 overflow-hidden">
+                        <div class="row g-0">
+                            <div class="col-6">
+                                <img src="/static/img/123.png" class="img-fluid w-100" alt="Before" style="height: 120px; object-fit: cover;">
+                                <div class="text-center small text-muted bg-light py-1">Before</div>
+                            </div>
+                            <div class="col-6">
+                                <img src="/static/img/123.png" class="img-fluid w-100" alt="After" style="height: 120px; object-fit: cover;">
+                                <div class="text-center small text-success bg-light py-1 fw-bold">After</div>
+                            </div>
+                        </div>
+                        <div class="card-body p-3">
+                            <span class="badge bg-primary rounded-pill mb-2">คอมพิวเตอร์</span>
+                            <h6 class="fw-bold">โน้ตบุ๊กเปิดไม่ติด/จอไม่ขึ้น</h6>
+                            <p class="text-muted small m-0">เปลี่ยนชิปการ์ดจอ และทำความสะอาดระบบระบายความร้อน</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card h-100 shadow-sm border-0 rounded-4 overflow-hidden">
+                        <div class="row g-0">
+                            <div class="col-6">
+                                <img src="/static/img/printer-before.png" class="img-fluid w-100" alt="Before" style="height: 120px; object-fit: cover;">
+                                <div class="text-center small text-muted bg-light py-1">Before</div>
+                            </div>
+                            <div class="col-6">
+                                <img src="/static/img/printer-before.png" class="img-fluid w-100" alt="After" style="height: 120px; object-fit: cover;">
+                                <div class="text-center small text-success bg-light py-1 fw-bold">After</div>
+                            </div>
+                        </div>
+                        <div class="card-body p-3">
+                            <span class="badge bg-warning text-dark rounded-pill mb-2">เครื่องพิมพ์</span>
+                            <h6 class="fw-bold">เครื่องพิมพ์กระดาษติด/พิมพ์ออกเป็นเส้น</h6>
+                            <p class="text-muted small m-0">เปลี่ยนชุดลูกยางดึงกระดาษ และล้างหัวพิมพ์</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card h-100 shadow-sm border-0 rounded-4 overflow-hidden">
+                        <div class="row g-0">
+                            <div class="col-6">
+                                <img src="/static/img/other-before.png" class="img-fluid w-100" alt="Before" style="height: 120px; object-fit: cover;">
+                                <div class="text-center small text-muted bg-light py-1">Before</div>
+                            </div>
+                            <div class="col-6">
+                                <img src="/static/img/other-after.png" class="img-fluid w-100" alt="After" style="height: 120px; object-fit: cover;">
+                                <div class="text-center small text-success bg-light py-1 fw-bold">After</div>
+                            </div>
+                        </div>
+                        <div class="card-body p-3">
+                            <span class="badge bg-secondary rounded-pill mb-2">อื่นๆ</span>
+                            <h6 class="fw-bold">เครื่องทำลายเอกสารติดขัด</h6>
+                            <p class="text-muted small m-0">ซ่อมแซมเฟืองขับและกำจัดเศษกระดาษที่อุดตัน</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="tab-pane fade" id="computer" role="tabpanel">
+            <div class="col-md-4">
+                    <div class="card h-100 shadow-sm border-0 rounded-4 overflow-hidden">
+                        <div class="row g-0">
+                            <div class="col-6">
+                                <img src="/static/img/123.png" class="img-fluid w-100" alt="Before" style="height: 120px; object-fit: cover;">
+                                <div class="text-center small text-muted bg-light py-1">Before</div>
+                            </div>
+                            <div class="col-6">
+                                <img src="/static/img/computer-before.png" class="img-fluid w-100" alt="After" style="height: 120px; object-fit: cover;">
+                                <div class="text-center small text-success bg-light py-1 fw-bold">After</div>
+                            </div>
+                        </div>
+                        <div class="card-body p-3">
+                            <span class="badge bg-primary rounded-pill mb-2">คอมพิวเตอร์</span>
+                            <h6 class="fw-bold">โน้ตบุ๊กเปิดไม่ติด/จอไม่ขึ้น</h6>
+                            <p class="text-muted small m-0">เปลี่ยนชิปการ์ดจอ และทำความสะอาดระบบระบายความร้อน</p>
+                        </div>
+                    </div>
+                </div>
+            <div class="text-center py-5">
+                <i class="bi bi-laptop fs-1 text-muted"></i>
+                <p class="text-muted mt-2">ผลงานซ่อมคอมพิวเตอร์</p>
+                
+            </div>
+        </div>
+        
+        <div class="tab-pane fade" id="printer" role="tabpanel">
+            <div class="col-md-4">
+                    <div class="card h-100 shadow-sm border-0 rounded-4 overflow-hidden">
+                        <div class="row g-0">
+                            <div class="col-6">
+                                <img src="/static/uploads/printer-before.jpg" class="img-fluid w-100" alt="Before" style="height: 120px; object-fit: cover;">
+                                <div class="text-center small text-muted bg-light py-1">Before</div>
+                            </div>
+                            <div class="col-6">
+                                <img src="/static/uploads/printer-after.jpg" class="img-fluid w-100" alt="After" style="height: 120px; object-fit: cover;">
+                                <div class="text-center small text-success bg-light py-1 fw-bold">After</div>
+                            </div>
+                        </div>
+                        <div class="card-body p-3">
+                            <span class="badge bg-warning text-dark rounded-pill mb-2">เครื่องพิมพ์</span>
+                            <h6 class="fw-bold">เครื่องพิมพ์กระดาษติด/พิมพ์ออกเป็นเส้น</h6>
+                            <p class="text-muted small m-0">เปลี่ยนชุดลูกยางดึงกระดาษ และล้างหัวพิมพ์</p>
+                        </div>
+                    </div>
+                </div>
+            <div class="text-center py-5">
+                <i class="bi bi-printer fs-1 text-muted"></i>
+                <p class="text-muted mt-2">ผลงานซ่อมเครื่องพิมพ์</p>
+            </div>
+        </div>
+
+        <div class="tab-pane fade" id="other" role="tabpanel">
+             <div class="col-md-4">
+                    <div class="card h-100 shadow-sm border-0 rounded-4 overflow-hidden">
+                        <div class="row g-0">
+                            <div class="col-6">
+                                <img src="/static/uploads/other-before.jpg" class="img-fluid w-100" alt="Before" style="height: 120px; object-fit: cover;">
+                                <div class="text-center small text-muted bg-light py-1">Before</div>
+                            </div>
+                            <div class="col-6">
+                                <img src="/static/uploads/other-after.jpg" class="img-fluid w-100" alt="After" style="height: 120px; object-fit: cover;">
+                                <div class="text-center small text-success bg-light py-1 fw-bold">After</div>
+                            </div>
+                        </div>
+                        <div class="card-body p-3">
+                            <span class="badge bg-secondary rounded-pill mb-2">อื่นๆ</span>
+                            <h6 class="fw-bold">เครื่องทำลายเอกสารติดขัด</h6>
+                            <p class="text-muted small m-0">ซ่อมแซมเฟืองขับและกำจัดเศษกระดาษที่อุดตัน</p>
+                        </div>
+                    </div>
+                </div>
+            <div class="text-center py-5">
+                <i class="bi bi-tools fs-1 text-muted"></i>
+                <p class="text-muted mt-2">ผลงานซ่อมอื่นๆ</p>
+            </div>
+        </div>
+
+    </div>
+</div>
+
+{% endblock %}
